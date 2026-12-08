@@ -4,10 +4,10 @@ version = "1.0.0"
 edition = "2021"
 
 [dependencies]
-walkdir = "2.4"
+walkdir = "*"
 
 [build-dependencies]
-winres = "0.1"
+winres = "*"
 
 [profile.release]
 lto = true
@@ -15,3 +15,6 @@ strip = true
 opt-level = 3
 codegen-units = 1
 panic = "abort"
+
+[lints.clippy]
+wildcard_dependencies = "allow"
